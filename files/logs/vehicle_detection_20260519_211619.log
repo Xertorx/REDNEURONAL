@@ -1,0 +1,68 @@
+2026-05-19 21:16:19,634 - __main__ - INFO - Sistema de logging inicializado
+2026-05-19 21:16:19,634 - __main__ - INFO - Sistema de Detección de Placas Vehiculares iniciado
+2026-05-19 21:16:19,635 - __main__ - INFO - Versión: 1.0
+2026-05-19 21:16:19,635 - __main__ - INFO - Directorio base: C:\Users\Sala_\Desktop\Red Neuronal\REDNEURONAL\files
+2026-05-19 21:16:19,635 - __main__ - INFO - Iniciando modo interactivo...
+2026-05-19 21:16:19,635 - __main__ - INFO - Preparando modelos para inferencia...
+2026-05-19 21:16:19,635 - neural_networks - INFO - Creando todos los modelos de la red neuronal...
+2026-05-19 21:16:19,637 - neural_networks - INFO - Construyendo modelo de detección de placas...
+2026-05-19 21:16:19,753 - neural_networks - INFO - Modelo de detección construido exitosamente
+2026-05-19 21:16:19,753 - neural_networks - INFO - Parámetros totales: 14,127,698
+2026-05-19 21:16:19,755 - tensorflow - WARNING - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-05-19 21:16:19,757 - neural_networks - INFO - Modelo compilado exitosamente
+2026-05-19 21:16:19,757 - neural_networks - INFO - Construyendo modelo OCR...
+2026-05-19 21:16:19,847 - neural_networks - INFO - Modelo OCR construido exitosamente
+2026-05-19 21:16:19,847 - neural_networks - INFO - Parámetros totales: 1,548,260
+2026-05-19 21:16:19,848 - neural_networks - INFO - Modelo OCR compilado exitosamente
+2026-05-19 21:16:19,848 - neural_networks - INFO - Construyendo modelo de clasificación...
+2026-05-19 21:16:20,452 - tensorflow - WARNING - From C:\Users\Sala_\AppData\Roaming\Python\Python313\site-packages\keras\src\backend\tensorflow\core.py:232: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+2026-05-19 21:16:20,467 - neural_networks - INFO - Modelo de clasificación construido
+2026-05-19 21:16:20,469 - neural_networks - INFO - Parámetros totales: 2,620,106
+2026-05-19 21:16:20,471 - neural_networks - INFO - Modelo de clasificación compilado
+2026-05-19 21:16:20,472 - neural_networks - INFO - Construyendo modelo de clasificación...
+2026-05-19 21:16:20,706 - neural_networks - INFO - Modelo de clasificación construido
+2026-05-19 21:16:20,707 - neural_networks - INFO - Parámetros totales: 2,621,267
+2026-05-19 21:16:20,708 - neural_networks - INFO - Modelo de clasificación compilado
+2026-05-19 21:16:20,708 - neural_networks - INFO - Construyendo modelo de clasificación...
+2026-05-19 21:16:20,941 - neural_networks - INFO - Modelo de clasificación construido
+2026-05-19 21:16:20,942 - neural_networks - INFO - Parámetros totales: 2,619,590
+2026-05-19 21:16:20,944 - neural_networks - INFO - Modelo de clasificación compilado
+2026-05-19 21:16:20,944 - neural_networks - INFO - Todos los modelos creados y compilados exitosamente
+2026-05-19 21:16:25,619 - __main__ - INFO - ================================================================================
+2026-05-19 21:16:25,619 - __main__ - INFO - INICIANDO ENTRENAMIENTO DE LOS MODELOS DE RED NEURONAL
+2026-05-19 21:16:25,620 - __main__ - INFO - ================================================================================
+2026-05-19 21:16:25,620 - __main__ - INFO - Creando arquitecturas de red neuronal...
+2026-05-19 21:16:25,620 - neural_networks - INFO - Creando todos los modelos de la red neuronal...
+2026-05-19 21:16:25,620 - neural_networks - INFO - Construyendo modelo de detección de placas...
+2026-05-19 21:16:25,683 - neural_networks - INFO - Modelo de detección construido exitosamente
+2026-05-19 21:16:25,683 - neural_networks - INFO - Parámetros totales: 14,127,698
+2026-05-19 21:16:25,685 - neural_networks - INFO - Modelo compilado exitosamente
+2026-05-19 21:16:25,685 - neural_networks - INFO - Construyendo modelo OCR...
+2026-05-19 21:16:25,757 - neural_networks - INFO - Modelo OCR construido exitosamente
+2026-05-19 21:16:25,757 - neural_networks - INFO - Parámetros totales: 1,548,260
+2026-05-19 21:16:25,758 - neural_networks - INFO - Modelo OCR compilado exitosamente
+2026-05-19 21:16:25,758 - neural_networks - INFO - Construyendo modelo de clasificación...
+2026-05-19 21:16:25,990 - neural_networks - INFO - Modelo de clasificación construido
+2026-05-19 21:16:25,991 - neural_networks - INFO - Parámetros totales: 2,620,106
+2026-05-19 21:16:25,992 - neural_networks - INFO - Modelo de clasificación compilado
+2026-05-19 21:16:25,992 - neural_networks - INFO - Construyendo modelo de clasificación...
+2026-05-19 21:16:26,226 - neural_networks - INFO - Modelo de clasificación construido
+2026-05-19 21:16:26,227 - neural_networks - INFO - Parámetros totales: 2,621,267
+2026-05-19 21:16:26,229 - neural_networks - INFO - Modelo de clasificación compilado
+2026-05-19 21:16:26,229 - neural_networks - INFO - Construyendo modelo de clasificación...
+2026-05-19 21:16:26,463 - neural_networks - INFO - Modelo de clasificación construido
+2026-05-19 21:16:26,463 - neural_networks - INFO - Parámetros totales: 2,619,590
+2026-05-19 21:16:26,465 - neural_networks - INFO - Modelo de clasificación compilado
+2026-05-19 21:16:26,465 - neural_networks - INFO - Todos los modelos creados y compilados exitosamente
+2026-05-19 21:16:26,466 - __main__ - INFO - 
+Arquitectura del modelo detection:
+2026-05-19 21:16:26,479 - __main__ - INFO - 
+Arquitectura del modelo ocr:
+2026-05-19 21:16:26,479 - __main__ - ERROR - Error durante el entrenamiento: 'PlateOCRModel' object has no attribute 'summary'
+Traceback (most recent call last):
+  File "C:\Users\Sala_\Desktop\Red Neuronal\REDNEURONAL\files\main.py", line 73, in train_models
+    model_obj.summary()
+    ^^^^^^^^^^^^^^^^^
+AttributeError: 'PlateOCRModel' object has no attribute 'summary'
+2026-05-19 21:16:26,482 - __main__ - ERROR - Error: 'PlateOCRModel' object has no attribute 'summary'

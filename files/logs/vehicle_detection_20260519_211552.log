@@ -1,0 +1,31 @@
+2026-05-19 21:15:52,301 - __main__ - INFO - Sistema de logging inicializado
+2026-05-19 21:15:52,302 - __main__ - INFO - Sistema de Detección de Placas Vehiculares iniciado
+2026-05-19 21:15:52,302 - __main__ - INFO - Versión: 1.0
+2026-05-19 21:15:52,302 - __main__ - INFO - Directorio base: C:\Users\Sala_\Desktop\Red Neuronal\REDNEURONAL\files
+2026-05-19 21:15:52,302 - __main__ - INFO - Iniciando modo interactivo...
+2026-05-19 21:15:52,302 - __main__ - INFO - Preparando modelos para inferencia...
+2026-05-19 21:15:52,303 - neural_networks - INFO - Creando todos los modelos de la red neuronal...
+2026-05-19 21:15:52,303 - neural_networks - INFO - Construyendo modelo de detección de placas...
+2026-05-19 21:15:52,433 - neural_networks - INFO - Modelo de detección construido exitosamente
+2026-05-19 21:15:52,434 - neural_networks - INFO - Parámetros totales: 14,127,698
+2026-05-19 21:15:52,436 - tensorflow - WARNING - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-05-19 21:15:52,438 - neural_networks - INFO - Modelo compilado exitosamente
+2026-05-19 21:15:52,438 - neural_networks - INFO - Construyendo modelo OCR...
+2026-05-19 21:15:52,536 - neural_networks - INFO - Modelo OCR construido exitosamente
+2026-05-19 21:15:52,536 - neural_networks - INFO - Parámetros totales: 1,548,260
+2026-05-19 21:15:52,537 - neural_networks - INFO - Modelo OCR compilado exitosamente
+2026-05-19 21:15:52,538 - neural_networks - INFO - Construyendo modelo de clasificación...
+2026-05-19 21:15:53,157 - tensorflow - WARNING - From C:\Users\Sala_\AppData\Roaming\Python\Python313\site-packages\keras\src\backend\tensorflow\core.py:232: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+2026-05-19 21:15:53,171 - neural_networks - INFO - Modelo de clasificación construido
+2026-05-19 21:15:53,174 - neural_networks - INFO - Parámetros totales: 2,620,106
+2026-05-19 21:15:53,177 - neural_networks - INFO - Modelo de clasificación compilado
+2026-05-19 21:15:53,177 - neural_networks - INFO - Construyendo modelo de clasificación...
+2026-05-19 21:15:53,411 - neural_networks - INFO - Modelo de clasificación construido
+2026-05-19 21:15:53,412 - neural_networks - INFO - Parámetros totales: 2,621,267
+2026-05-19 21:15:53,413 - neural_networks - INFO - Modelo de clasificación compilado
+2026-05-19 21:15:53,413 - neural_networks - INFO - Construyendo modelo de clasificación...
+2026-05-19 21:15:53,651 - neural_networks - INFO - Modelo de clasificación construido
+2026-05-19 21:15:53,652 - neural_networks - INFO - Parámetros totales: 2,619,590
+2026-05-19 21:15:53,654 - neural_networks - INFO - Modelo de clasificación compilado
+2026-05-19 21:15:53,654 - neural_networks - INFO - Todos los modelos creados y compilados exitosamente

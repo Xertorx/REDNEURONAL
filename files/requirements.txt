@@ -1,0 +1,52 @@
+# ============================================================================
+# REQUISITOS DEL SISTEMA - DEPENDENCIAS DE PYTHON
+# ============================================================================
+# Instalar con: pip install -r requirements.txt
+
+# Framework de Deep Learning
+tensorflow==2.21.0
+
+# Procesamiento de imágenes
+opencv-python>=4.8.1.78
+Pillow>=10.4.0
+scikit-image>=0.24.0
+
+# Computación científica
+numpy>=2.0.0
+scipy>=1.14.0
+
+# Análisis de datos
+pandas>=2.2.0
+
+# Utilidades
+matplotlib>=3.9.0
+seaborn>=0.13.2
+tqdm>=4.66.4
+
+# OCR (Optical Character Recognition)
+pytesseract>=0.3.10
+easyocr>=1.7.0
+
+# Procesamiento de audio/video (opcional)
+# librosa==0.10.0
+# moviepy==1.0.3
+
+# Utilidades de desarrollo
+ipython>=8.28.0
+jupyter>=1.0.0
+notebook>=7.2.0
+
+# Logging y monitoreo
+python-dotenv==1.0.0
+
+# Herramientas de calidad de código
+flake8==6.1.0
+black==23.9.1
+pylint==3.0.2
+
+# Testing
+pytest==7.4.2
+pytest-cov==4.1.0
+
+# Herramientas de configuración
+pyyaml==6.0.1
